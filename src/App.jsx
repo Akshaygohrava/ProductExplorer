@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
 import axios from 'axios'
 import './App.css'
 import NavBar from './components/NavBar'
+import Footer from './components/Footer'
 import Home from './components/Home'
 import Favorites from './pages/Favorites'
 import SearchResults from './pages/SearchResults'
@@ -83,6 +84,7 @@ function App() {
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
++      <Footer />
     </BrowserRouter>
   )
 }
